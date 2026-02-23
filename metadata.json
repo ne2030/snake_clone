@@ -1,0 +1,5 @@
+{
+  "name": "Snake.io Multiplayer",
+  "description": "A real-time multiplayer Snake.io clone with bots and smooth interpolation.",
+  "requestFramePermissions": []
+}

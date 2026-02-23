@@ -1,0 +1,12 @@
+export const WORLD_SIZE = 4000;
+export const TICK_RATE = 30; // 30 ticks per second
+export const TICK_MS = 1000 / TICK_RATE;
+export const SNAKE_SPEED = 300; // units per second
+export const SNAKE_BOOST_SPEED = 600;
+export const SNAKE_RADIUS = 15;
+export const FOOD_RADIUS = 8;
+export const INITIAL_LENGTH = 10;
+export const FOOD_SPAWN_RATE = 5; // foods per second
+export const MAX_FOOD = 500;
+export const FOOD_VALUE = 5; // score per food
+export const SEGMENT_DISTANCE = 10; // distance between segments
